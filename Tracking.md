@@ -1,0 +1,3 @@
+When a user begins tracking a shiny Pokémon, they will enter the initial amount of encounters they have had, and the start date is the timestamp of said moment. When the user marks the Pokémon in their shiny checklist as caught, the end date is set to that timestamp and they are prompted to enter the total amount of encounters it took to catch the shiny Pokémon.
+
+More than likely this feature will be visualized and interacted with through the Pokémon panel with a `Start Tracking Shiny` button if it is not marked as caught.
