@@ -11,6 +11,21 @@ Checklists Table
 	}
 }
 ````
+Events Table
+````
+{
+	uuid: {
+		backgroundImage: "https://pokemongolive.com/img/posts/globalchallenge2019logo.jpg",
+		endDate: June 25, 2019 at 4:00:00 PM UTC-4,
+		eventImage: "images/misc/rare_candy.png",
+		link: "https://pokemongolive.com/en/post/globalchallenge2019/",
+		metadata: "{}",
+		startDate: July 9, 2019 at 4:00:00 PM UTC-4,
+		summary: "",
+		title: "Candela's XP Research Reward"
+	}
+}
+````
 Pokedex Table
 ````
 {
