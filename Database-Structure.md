@@ -16,12 +16,16 @@ Events Table
 {
 	uuid: {
 		backgroundImage: "https://pokemongolive.com/img/posts/globalchallenge2019logo.jpg",
+                bonuses: "[{'type': 'candy', 'text': '2x Catch Candy'},{'type': 'egg', 'text': '1/2 Egg Distance'}]",
+                counters: "{}",
 		endDate: June 25, 2019 at 4:00:00 PM UTC-4,
 		eventImage: "images/misc/rare_candy.png",
+                features: "['Encounter more rock type Pokemon, including ...']",
+                fieldResearch: "[{'reward': 'path_to_image', 'task': 'Make 1 Excellent Throw'}]",
 		link: "https://pokemongolive.com/en/post/globalchallenge2019/",
-		metadata: "{}",
+                shinies: "['025', '026']",
 		startDate: July 9, 2019 at 4:00:00 PM UTC-4,
-		summary: "",
+		summary: "blahblahblah",
 		title: "Candela's XP Research Reward"
 	}
 }
